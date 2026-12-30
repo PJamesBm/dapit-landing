@@ -1,0 +1,4 @@
+# The key of the Android app. Never upload it.
+*.keystore
+*.jks
+signing-key-info.txt
